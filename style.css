@@ -1,0 +1,28 @@
+/* Hide Home Feed */
+body.study-mode-on ytd-browse[page-subtype="home"] #contents {
+  display: none !important;
+}
+
+/* Hide Shorts shelf & Shorts button in sidebar */
+body.study-mode-on ytd-reel-shelf-renderer,
+body.study-mode-on ytd-guide-entry-renderer a[title="Shorts"],
+body.study-mode-on ytd-mini-guide-entry-renderer[aria-label="Shorts"] {
+  display: none !important;
+}
+
+/* Hide Right Sidebar Recommendations while watching a video */
+body.study-mode-on #secondary,
+body.study-mode-on #related {
+  display: none !important;
+}
+
+/* Hide Comments section */
+body.study-mode-on #comments {
+  display: none !important;
+}
+
+/* Center the video player nicely when sidebar is hidden */
+body.study-mode-on ytd-watch-flexy #primary {
+  margin: 0 auto !important;
+  max-width: 1100px !important;
+}

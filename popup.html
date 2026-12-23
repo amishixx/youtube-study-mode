@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      width: 240px;
+      padding: 18px;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f6f0ff, #ffffff);
+      color: #2d1b4e;
+      text-align: center;
+    }
+    h2 {
+      font-size: 16px;
+      margin: 0 0 6px;
+    }
+    p {
+      font-size: 12px;
+      color: #6b5b88;
+      margin: 0 0 16px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    .off {
+      background: #e9e0f5;
+      color: #3d246c;
+    }
+    .on {
+      background: #7c4dff;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎯 YouTube Study Mode</h2>
+  <p id="status">Distractions are visible</p>
+  <button id="toggleBtn" class="off">Turn ON</button>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Study Mode",
+  "version": "1.0",
+  "description": "Hides YouTube home feed, Shorts, comments, and recommended videos so you can study without distractions.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["style.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
