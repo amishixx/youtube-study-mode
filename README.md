@@ -14,6 +14,31 @@ A lightweight **Manifest V3 Chrome Extension** that helps you stay focused on Yo
 - **JavaScript** (Content script, popup logic, `chrome.storage.sync`)
 
 ## 📂 Project Structure
+
+🚀 How to Install Locally
+Clone or download this repository:
+
+Bash
+git clone [https://github.com/amishixx/youtube-study-mode.git](https://github.com/amishixx/youtube-study-mode.git)
+Open Google Chrome and go to chrome://extensions.
+
+Enable Developer mode (top-right toggle).
+
+Click Load unpacked (top-left) and select the youtube-study-mode folder.
+
+Open YouTube, click the YouTube Study Mode icon in your toolbar, and hit Turn ON!
+
+👤 Author
+Built by Amishi Srivastava (@amishixx)
+
+
+### How to add it to your repo
+In your VS Code terminal (inside `youtube-study-mode`), create the file with `ni README.md`, paste the content above, save (`Ctrl + S`), and push:
+```powershell
+git add README.md
+git commit -m "docs: add README"
+git push
+
 ```text
 youtube-study-mode/
 ├── manifest.json   # Extension configuration & permissions
